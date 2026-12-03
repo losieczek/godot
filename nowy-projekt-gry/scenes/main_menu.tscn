@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://b3tuu44pgaolm"]
+
+[ext_resource type="Script" uid="uid://ijffhld2hb57" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+
+[node name="main menu" type="Node2D" unique_id=1634524297]
+script = ExtResource("1_l6cm7")
+
+[node name="button_menager" type="Control" parent="." unique_id=1295428749]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="start" type="Button" parent="button_menager" unique_id=1768028389]
+layout_mode = 0
+offset_left = 367.0
+offset_top = 122.0
+offset_right = 829.0
+offset_bottom = 229.0
+text = "start"
+
+[node name="idk" type="Button" parent="button_menager" unique_id=1691826156]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 362.0
+offset_top = 301.0
+offset_right = 837.0
+offset_bottom = 408.0
+text = "nic"
+
+[node name="quit" type="Button" parent="button_menager" unique_id=167179466]
+layout_mode = 0
+offset_left = 368.0
+offset_top = 474.0
+offset_right = 843.0
+offset_bottom = 583.0
+text = "wyjdz"
+
+[connection signal="pressed" from="button_menager/start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="button_menager/idk" to="." method="_on_idk_pressed"]
+[connection signal="pressed" from="button_menager/quit" to="." method="_on_quit_pressed"]
